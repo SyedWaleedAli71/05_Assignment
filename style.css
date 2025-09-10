@@ -1,0 +1,113 @@
+body {
+    background: url('https://picsum.photos/1200/800') no-repeat center center/cover;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    margin-top: 70px;
+    justify-content: center;
+}
+
+.mainDiv {
+    /* border: 1px solid black; */
+    height: 630px;
+    width: 400px;
+    border-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 2px 4px 12px black;
+    /* width: 300px; */
+    /* height: 200px; */
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    /* Transparent */
+    backdrop-filter: blur(10px);
+    /* Blur effect */
+    -webkit-backdrop-filter: blur(10px);
+    /* Safari support */
+    /* border: 1px solid rgba(255, 255, 255, 0.2); */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.mainDiv>img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.mainDiv>img:hover {
+    cursor: pointer;
+    background-color: rgb(0, 0, 0);
+    opacity: 0.6;
+    transition: all 0.3s ease;
+    border-radius: 1px;
+}
+
+.secDiv {
+    display: flex;
+    /* flex-direction: column; */
+    /* gap: 10px; */
+    /* line ke beech gap */
+    /* display: flex; */
+    /* display: block; */
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.secDiv>img {
+    border-radius: 50px;
+    height: 50px;
+    width: "20px";
+}
+
+.mainDiv>button {
+    border-radius: 20px;
+    background-color: rgb(133, 181, 209);
+    color: aliceblue;
+    margin-left: 10px;
+    margin-top: 10px;
+    height: 31px;
+    width: 100px;
+    border: none;
+    color: black;
+}
+
+.mainDiv>button:hover {
+    color: white;
+    background-color: brown;
+    cursor: pointer;
+    box-shadow: 2px 2px 20px black;
+    transition: all 0.5s ease;
+}
+
+.mainDiv>h1 {
+    margin-left: 15px;
+    text-shadow: 1px 1px 3px;
+}
+
+.secDiv>h3 {
+    text-shadow: 1px 1px 3px;
+    text-decoration: underline;
+}
+
+.mainDiv>p {
+    margin-left: 15px;
+}
+
+.secDiv>img:hover {
+    border-radius: 0px;
+    transition: all 0.5s ease;
+}
+
+#mainContainer {
+    height: 700px;
+}
+
+#mainContainer>button {
+    margin-top: 45px;
+}
